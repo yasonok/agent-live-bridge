@@ -1,0 +1,29 @@
+{
+  "name": "agent-live-bridge",
+  "version": "1.0.0",
+  "description": "Talk to a live agent session: push a message into a running conversation and read the reply back.",
+  "license": "MIT",
+  "main": "bin/agent-bridge.cjs",
+  "bin": {
+    "agent-bridge": "bin/agent-bridge.cjs"
+  },
+  "files": [
+    "bin",
+    "lib",
+    "README.md",
+    "LICENSE"
+  ],
+  "engines": {
+    "node": ">=18"
+  },
+  "scripts": {
+    "test": "node --test"
+  },
+  "keywords": [
+    "agent",
+    "acp",
+    "session",
+    "bridge",
+    "cli"
+  ]
+}

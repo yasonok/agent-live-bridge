@@ -1,0 +1,44 @@
+
+> agent-live-bridge@1.0.0 test
+> node --test
+
+✔ parseArgs reads flags and values (1.016063ms)
+✔ parseArgs keeps a flag without a value as true (0.168816ms)
+✔ parseArgs reports an unknown command (0.192121ms)
+✔ parseArgs needs a valid acp mode (0.125785ms)
+✔ usage lists every command (0.202134ms)
+✔ the ACP client talks to a stdio agent and gets the last answer (32.645357ms)
+✔ the ACP client surfaces protocol errors (30.625014ms)
+✔ the ACP client lists sessions and enqueues a message (26.487566ms)
+✔ push sends the message and returns the queue item id (45.753297ms)
+✔ read returns the messages of a session (6.741208ms)
+✔ cancel removes a queued message (3.130618ms)
+✔ a failing request raises an error with the status code (3.171184ms)
+✔ the bearer token is sent when one is configured (2.669653ms)
+✔ a sender is always an object, never a plain string (0.174558ms)
+✔ a message without a sender has no sender field (0.055408ms)
+✔ parseArgs without a command shows the help (0.044661ms)
+✔ parseArgs reads a value that contains spaces (0.067074ms)
+✔ parseArgs rejects acp without a mode (0.051601ms)
+✔ a request times out when the agent never answers (302.725145ms)
+✔ pending requests fail when the agent cli exits (3.821404ms)
+✔ a request before start is an error (0.297233ms)
+✔ noise on stdout that is not JSON is ignored (33.874831ms)
+✔ a prompt with no text chunks returns empty text (2.359032ms)
+✔ http errors carry the status and the body (2.955619ms)
+✔ an empty response body is not a crash (2.195459ms)
+✔ session ids are url encoded and a trailing slash on the base is fine (2.581978ms)
+✔ no bearer header is sent when no token is configured (2.881053ms)
+✔ the CLI rejects an unknown command with exit code 1 (33.123858ms)
+✔ the CLI shows the usage when called without arguments (31.195531ms)
+✔ push without --text is rejected before any request (30.367781ms)
+✔ push through the CLI reaches the HTTP service (77.206603ms)
+✔ a connection failure is reported by the CLI instead of crashing (65.7081ms)
+ℹ tests 32
+ℹ suites 0
+ℹ pass 32
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 820.832359
